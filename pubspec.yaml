@@ -10,7 +10,7 @@ executables:
   tickets_service_mcp:
 
 dependencies:
-  mcp_dart: ^2.4.4
+  mcp_dart: ^2.4.5
   path: ^1.9.1
 
 dev_dependencies:
